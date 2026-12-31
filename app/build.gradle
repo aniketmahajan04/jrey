@@ -1,0 +1,14 @@
+plugins { id 'application' }
+
+repositories { mavenCentral() }
+
+dependencies { implementation 'org.java-gi:gtk:1.0.0-RC3' }
+
+application {
+    mainClass = 'launcher.Main'
+    applicationDefaultJvmArgs = ['--enable-native-access=ALL-UNNAMED']
+}
+
+tasks.named('run') {
+    environment 'LD_PRELOAD', '/usr/lib/libgtk4-layer-shell.so'
+}

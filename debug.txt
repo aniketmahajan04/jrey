@@ -1,0 +1,34 @@
+cat: build.gradle: No such file or directory
+openjdk version "25.0.5.1" 2026-11-17
+OpenJDK Runtime Environment (build 25.0.5.1)
+OpenJDK 64-Bit Server VM (build 25.0.5.1, mixed mode, sharing)
+
+------------------------------------------------------------
+Gradle 9.9.3
+------------------------------------------------------------
+
+Build time:    2026-11-27 14:04:14 UTC
+Revision:      0dd6ee0b627383856db81ba6635c3fc6718160ce
+
+Kotlin:        2.4.21
+Groovy:        4.0.33
+Ant:           Apache Ant(TM) version 1.10.17 compiled on April 6 2026
+Launcher JVM:  25.0.5.1 (Arch Linux 25.0.5.1)
+Daemon JVM:    /usr/lib/jvm/java-25-openjdk (no Daemon JVM specified, using current Java home)
+OS:            Linux 7.3.9-arch1-1 amd64
+
+Calculating task graph as no cached configuration is available for tasks: dependencies --configuration compileClasspath
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+configuration 'compileClasspath' not found in configuration container for root project 'jrey'.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 418ms
+Configuration cache entry stored.
